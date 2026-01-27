@@ -1,6 +1,6 @@
 
 [rewrite_local]
-^https?:\/\/yopu\.co\/api\/user\/info url script-response-body https://raw.githubusercontent.com/chxm1023/Rewrite/main/youpume.js
+^https?:\/\/yopu\.co\/api\/user\/info url script-response-body https://raw.githubusercontent.com/seryte/QuantmultxDry/refs/heads/master/yp.js
 
 [mitm]
 hostname = yopu.co
