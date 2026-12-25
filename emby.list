@@ -1,0 +1,40 @@
+# Emby 全部直连 (Quantumult X remote rule)
+# 更新: 2026-12-25
+# 自建
+HOST-SUFFIX,dpluss.eu.org,DIRECT
+IP-CIDR,192.168.123.116/32,DIRECT
+# 龟仙屋
+HOST-SUFFIX,gxwplay.top,DIRECT
+HOST-SUFFIX,gxwplay.com,DIRECT
+# OK
+HOST-SUFFIX,okemby.org,DIRECT
+# 宸宇
+HOST-SUFFIX,dylan.xin,DIRECT
+# 宸澄
+HOST-SUFFIX,wybcs.work,DIRECT
+# Moonkk
+HOST,emby.my,DIRECT
+# 闷豹
+HOST-SUFFIX,zhouzhou00.dpdns.org,DIRECT
+# 海豚
+HOST-SUFFIX,barrybarry.top,DIRECT
+# 略略略
+HOST-SUFFIX,5671234.xyz,DIRECT
+# CC公益
+HOST-SUFFIX,ccemby.eu.org,DIRECT
+# 光影
+HOST-SUFFIX,aurx.top,DIRECT
+# Paul
+HOST-SUFFIX,imetyou.top,DIRECT
+# MyGo
+HOST-SUFFIX,agagag.eu.org,DIRECT
+# 二刺螈
+HOST-SUFFIX,nijigem.by,DIRECT
+# Nya
+HOST-SUFFIX,bangumi.ca,DIRECT
+# Aetrix
+HOST-SUFFIX,aetrix.love,DIRECT
+# 盒马
+HOST-SUFFIX,fzdn1.com,DIRECT
+# 银河列车 (Emby未开通, 先备)
+HOST-SUFFIX,pre-s.com,DIRECT
