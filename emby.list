@@ -3,7 +3,6 @@
 # 说明: 每家多条线路逐条列出, 末尾 HOST-SUFFIX 兜底新子域名
 # 自建
 HOST-SUFFIX,dpluss.eu.org,DIRECT
-IP-CIDR,192.168.123.116/32,DIRECT
 # 龟仙屋 (直连/东亚/北美/欧洲)
 HOST,zxngw-direct.gxwplay.top,DIRECT
 HOST,sg-proxy.gxwplay.com,DIRECT
