@@ -62,3 +62,13 @@ HOST-SUFFIX,fzdn1.com,DIRECT
 # 银河列车 (Emby未开通, 先备)
 HOST,twilight.pre-s.com,DIRECT
 HOST-SUFFIX,pre-s.com,DIRECT
+# 予初 (多域名线路)
+HOST,embya.yusen.cyou,DIRECT
+HOST,13.yusen.cyou,DIRECT
+HOST-SUFFIX,yusen.cyou,DIRECT
+HOST,aaa.yusen6.ccwu.cc,DIRECT
+HOST-SUFFIX,yusen6.ccwu.cc,DIRECT
+HOST,emby.yusen.cc.cd,DIRECT
+HOST-SUFFIX,yusen.cc.cd,DIRECT
+HOST,emby.yusen.us.ci,DIRECT
+HOST-SUFFIX,yusen.us.ci,DIRECT
