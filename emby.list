@@ -65,3 +65,13 @@ HOST-SUFFIX,pre-s.com,DIRECT
 # 予初Pro (2026-12-19 换新架构, 旧账号弃用)
 HOST,yuchu.tv,DIRECT
 HOST-SUFFIX,yuchu.tv,DIRECT
+# 予初旧线路 (保留)
+HOST,embya.yusen.cyou,DIRECT
+HOST,13.yusen.cyou,DIRECT
+HOST-SUFFIX,yusen.cyou,DIRECT
+HOST,aaa.yusen6.ccwu.cc,DIRECT
+HOST-SUFFIX,yusen6.ccwu.cc,DIRECT
+HOST,emby.yusen.cc.cd,DIRECT
+HOST-SUFFIX,yusen.cc.cd,DIRECT
+HOST,emby.yusen.us.ci,DIRECT
+HOST-SUFFIX,yusen.us.ci,DIRECT
