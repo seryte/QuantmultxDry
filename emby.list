@@ -26,3 +26,4 @@ HOST-SUFFIX,20031104.xyz,DIRECT
 HOST,nay.007.us.kg,DIRECT
 # 守候/SNTP 禁止大陆直连, 必须代理 (服方警告, 直连封号)
 HOST-SUFFIX,cn2gias.uk,proxy
+HOST-SUFFIX,lyezi.cc,DIRECT
